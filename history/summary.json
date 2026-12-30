@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.mailertogo.com.ico",
     "slug": "website",
     "status": "up",
-    "uptime": "99.91%",
+    "uptime": "99.92%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.91%",
-    "time": 603,
-    "timeDay": 675,
-    "timeWeek": 645,
-    "timeMonth": 589,
-    "timeYear": 603,
+    "uptimeYear": "99.92%",
+    "time": 601,
+    "timeDay": 453,
+    "timeWeek": 608,
+    "timeMonth": 570,
+    "timeYear": 601,
     "dailyMinutesDown": {
       "2026-10-25": 195
     }
@@ -30,11 +30,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 299,
-    "timeDay": 443,
-    "timeWeek": 355,
-    "timeMonth": 311,
-    "timeYear": 299,
+    "time": 297,
+    "timeDay": 266,
+    "timeWeek": 327,
+    "timeMonth": 299,
+    "timeYear": 297,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +48,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
-    "time": 242,
-    "timeDay": 340,
-    "timeWeek": 287,
-    "timeMonth": 304,
-    "timeYear": 242,
+    "time": 241,
+    "timeDay": 210,
+    "timeWeek": 266,
+    "timeMonth": 296,
+    "timeYear": 241,
     "dailyMinutesDown": {
       "2026-10-25": 195
     }
@@ -68,11 +68,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.92%",
-    "time": 218,
-    "timeDay": 370,
-    "timeWeek": 268,
-    "timeMonth": 231,
-    "timeYear": 218,
+    "time": 217,
+    "timeDay": 221,
+    "timeWeek": 252,
+    "timeMonth": 221,
+    "timeYear": 217,
     "dailyMinutesDown": {
       "2026-10-25": 194
     }
